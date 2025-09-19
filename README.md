@@ -1,69 +1,80 @@
-## Your Name
 
-A sentence about who and what you are. Then a sentence about what you've achieved. And then a sentence about what excites you about tech.
+# Victor Alexander
 
-## Projects
+📍 Ikorodu, Lagos State  
+📞 +2348166929015  
+📧 Valexander0212@gmail.com  
+[LinkedIn: alexandervictor0212](https://www.linkedin.com/in/alexandervictor0212?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)  
 
-| Name                         | Description       | Tech/tools        |
-| ---------------------------- | ----------------- | ----------------- |
-| **Final project**            | A webapp to do x. | React, Jest, etc. |
-| **Something else worked on** | A webapp to do y. | Ruby              |
+---
+
+## Profile Summary
+
+Adaptable professional with expertise in digital marketing, graphic design, education, research, and laboratory operations. Skilled in executing social media campaigns, creating impactful visuals, and instructing students at various academic levels. Proficient in Google Workspace, Microsoft Office, and essential digital tools. Organized, detail-oriented, and collaborative, with strong communication skills. Eager to contribute creativity and dedication to marketing and cross-functional roles within dynamic organizations.
+
+---
+
+## Core Skills
+
+- **Digital Marketing:** SEO, SEM, Content Development, Social Media Strategy (Instagram, Twitter, Facebook)
+- **Graphic Design:** Adobe Photoshop, Canva
+- **Productivity Tools:** Microsoft Office Suite, Google Workspace
+- **Technical Skills:** Pictoblox, Scratch, Visual Studio (Basic Programming)
+- Virtual Assistance & Workflow Coordination
+- Research & Laboratory Techniques
+- Teaching, Mentorship & Training
+- Communication, Teamwork, Problem-Solving
+
+---
+
+## Projects & Highlights
+
+- Created over 50 marketing flyers and social media graphics, increasing business visibility and engagement.
+- Mentored more than 30 students in STEM competitions, enhancing their skills and confidence.
+- Introduced students to programming using Pictoblox, Scratch, and Visual Studio, enabling them to understand coding logic and develop creative projects.
+
+---
 
 ## Work Experience
 
-**Company Name** (start-date to end-date)  
-_Your job title_
+**Digital Marketer** – **Chibuzor Ltd**, Lagos, Nigeria _(Full-time)_  
+*2023 – 2024*  
+- Led digital marketing campaigns across social platforms, increasing audience engagement by 15%.
+- Designed visual assets to boost brand recognition and follower interaction.
+- Supported SEO and managed paid advertising to improve online presence.
+- Developed creative strategies for brand growth.
 
-- Any experience, including roles and responsibilities and results achived in bullet point format.
+**STEM Tutor (NYSC Corps Member)** – **Stemlab Africa**, Lagos, Nigeria  
+*2024 – Present*  
+- Teach coding and robotics to over 1,000 students across multiple schools and grade levels, delivering accessible lessons that clarify complex concepts.
+- Lead hands-on projects to strengthen students’ problem-solving and creativity.
+- Organize technology workshops to foster innovation among young learners.
 
-**Company Name** (start-date to end-date)  
-_Your job title_
+**Teaching Assistant** – **Independent/Private Schools**, Lagos, Nigeria  
+*2017 – 2024*  
+- Instructed and mentored students in a range of subjects.
+- Developed engaging teaching strategies to demystify difficult topics.
+- Supported students’ academic growth through personalized guidance.
 
-- Any experience relevent to software development
+**Research & Laboratory Assistant** – **University Projects**, Lagos, Nigeria  
+*2018 – 2024*  
+- Conducted academic research and laboratory experiments with precision and adherence to protocols.
+- Analyzed data and compiled comprehensive reports to support research outcomes.
+- Collaborated with teams to execute experiments and achieve project goals.
 
-## Skills
-
-Your previous experience is really important. You will need to make it really clear to someone who has not worked in your field before exactly how your experience will be useful in software development.
-
-Consider skills relevent to software development. Then consider projects you've worked on before Makers that you feel proud of and/or you think are relevent to technology. Good examples clearly explain the impact you've had. 
-
-
-Here's an example
-
-#### Communication
-I honed my communication skills while completing my thesis at university, which involved writing and defending a dissertation to a board of professors and Ph.D. candidates. I further developed these skills when I was working in a digital marketing agency where I presented quarterly business reviews to C-level stakeholders. In doing so, I synthesised complex technical information into a digestible but comprehensive story for the different levels of knowledge in the room. My communication skills have also often come in handy while training to be a developer. For example, I recently ran a session for my mentees, who have only been coding for a few weeks, on how to use mocks to improve unit test isolation. I received feedback that the session was well run and helped them understand this potentially confusing topic.
-
-#### Another skill
-
-- I achieved A during my work at B (job, or otherwise)
-- I contributed to the growth of X while doing Y (job, or otherwise)
-- I built this, made this, broke this, fixed this, etc.
-- A link to some on-line evidence (blogs, videos, articles, etc.)
-
-#### Another skill
-
+---
 
 ## Education
 
-#### Makers Academy (start_date to end_date)
-- Use short descriptions of what you did and a skill you used. (Similar to format from the 'Work Experience' section above)
-- e.g Frequently used paring in order to problemsolve effeciently, requiring teamwork and communication.
-- you might also mention aspects some other skills/knowledge listed below: 
-- OOP, TDD, MVC, DDD
-- Agile/XP
-- Ruby, Rails, JavaScript
-- RSpec, Jasmine
+**B.Sc. Physiology**  
+University of Ibadan, Oyo State, Nigeria | 2018 – 2024  
+- Completed research and laboratory projects as part of the curriculum.
 
-#### Your University / College (start_date to end_date)
+---
 
-- Subject, any specialisms
-- Grade
-- Other cool stuff
+## Professional Courses & Certifications
 
-#### Any other qualifications
-
-That in some arguable way make you a better software developer or well-rounded person
-
-## Hobbies
-
-Any cool stuff that makes you a super part of a software development team
+- **Google Digital Marketing Fundamentals** – Udemy  
+- **Graphic Design Masterclass** – Udemy  
+- **Certified Virtual Assistant** – ALX Nigeria  
+````
